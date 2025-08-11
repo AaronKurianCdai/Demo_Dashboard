@@ -1,0 +1,101 @@
+// Centralized dummy data for Test module
+// Kept as JavaScript per user request
+
+/**
+ * Project rows shown in Test -> user tables
+ * Mirrors fields visible in the provided screenshot: No, Domain, User, User Email, Created At,
+ * DNS verified, TXT verified, Actions
+ */
+export const projects = [
+  {
+    id: 1,
+    domain: "elementr.io",
+    userName: "Sha Fha",
+    userEmail: "meshafha@gmail.com",
+    createdAt: "Aug 11, 2025, 02 PM",
+    dnsVerified: false,
+    txtVerified: true,
+    actions: ["Project", "Website", "Unpublish", "Validate"],
+  },
+  {
+    id: 2,
+    domain: "crowne-group.co.uk",
+    userName: "Reviere Media",
+    userEmail: "pdramm23@gmail.com",
+    createdAt: "Aug 11, 2025, 12 PM",
+    dnsVerified: true,
+    txtVerified: true,
+    actions: ["Project", "Website", "Unpublish", "Validate"],
+  },
+  {
+    id: 3,
+    domain: "windowcleanerus.com",
+    userName: "Jakeb Wagner",
+    userEmail: "jakebwagner202@gmail.com",
+    createdAt: "Aug 11, 2025, 09 AM",
+    dnsVerified: true,
+    txtVerified: true,
+    actions: ["Project", "Website", "Unpublish", "Validate"],
+  },
+  {
+    id: 4,
+    domain: "nortexai.com",
+    userName: "jmoyers",
+    userEmail: "jmoyers@hotmail.com",
+    createdAt: "Aug 10, 2025, 02 AM",
+    dnsVerified: true,
+    txtVerified: true,
+    actions: ["Project", "Website", "Unpublish", "Validate"],
+  },
+  {
+    id: 5,
+    domain: "entakeai.com",
+    userName: "Aryeh East",
+    userEmail: "aryheeast@gmail.com",
+    createdAt: "Aug 10, 2025, 05 AM",
+    dnsVerified: true,
+    txtVerified: true,
+    actions: ["Project", "Website", "Unpublish", "Validate"],
+  },
+  {
+    id: 6,
+    domain: "nsquare.life",
+    userName: "Lakshmi Satish Maddela",
+    userEmail: "lakshmisatish@prasthana.com",
+    createdAt: "Aug 09, 2025, 07 PM",
+    dnsVerified: false,
+    txtVerified: false,
+    actions: ["Project", "Website", "Unpublish", "Validate"],
+  },
+  {
+    id: 7,
+    domain: "emc.clarfield.ca",
+    userName: "Aaron Clarfield",
+    userEmail: "aaron@clarenceinc.com",
+    createdAt: "Aug 09, 2025, 08 AM",
+    dnsVerified: true,
+    txtVerified: true,
+    actions: ["Project", "Website", "Unpublish", "Validate"],
+  },
+  {
+    id: 8,
+    domain: "elegantlylimitedsaas.com",
+    userName: "Tag Ga",
+    userEmail: "info@leaderperformancework.com",
+    createdAt: "Aug 08, 2025, 03 PM",
+    dnsVerified: true,
+    txtVerified: true,
+    actions: ["Project", "Website", "Unpublish", "Validate"],
+  },
+  {
+    id: 9,
+    domain: "nclonlineLtdsaas.com",
+    userName: "Tag Ga",
+    userEmail: "info@leaderperformancework.com",
+    createdAt: "Aug 08, 2025, 02 PM",
+    dnsVerified: true,
+    txtVerified: true,
+    actions: ["Project", "Website", "Unpublish", "Validate"],
+  },
+];
+
